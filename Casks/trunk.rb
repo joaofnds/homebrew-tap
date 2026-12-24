@@ -7,7 +7,7 @@ cask "trunk" do
     url "https://github.com/joaofnds/trunk/releases/download/v0.86.6/Trunk_0.86.6_x64.dmg"
   end
   on_arm do
-    sha256 ""
+    sha256 "ad16762246995728b54d1efa1a6a0dbd0768effcfae545f0f41c2e92c755f836"
     url "https://github.com/joaofnds/trunk/releases/download/v0.86.6/Trunk_0.86.6_aarch64.dmg"
   end
 
